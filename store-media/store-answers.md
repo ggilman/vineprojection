@@ -7,6 +7,11 @@ Upload zip: `dist/vine-etv-analyzer-<version>.zip` (manifest.json at the top; le
 Chrome Web Store item ID: `ljfgbhlpblmfdnhmlppnpfbgpmjnnafo`
 Store page (once published): https://chromewebstore.google.com/detail/ljfgbhlpblmfdnhmlppnpfbgpmjnnafo
 
+Edge store ID: `0RDCKC24F8K3`
+Edge product ID: `b9dd254a-9c09-408a-ac14-dd0f2e8ffa6b` (the ID the Edge Add-ons publish API uses)
+Edge store page: https://microsoftedge.microsoft.com/addons/detail/<Edge extension ID>. The Edge
+extension ID is a different, 32-letter ID that Partner Center shows once the extension is published.
+
 ## URLs
 
 | Field | Value |
