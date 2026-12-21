@@ -1,4 +1,4 @@
-# Copyright (c) 2026 George Gilman
+# Copyright (c) 2026 Bayland Blue LLC
 # SPDX-License-Identifier: MIT
 """
 Vine ETV Analyzer
@@ -2514,7 +2514,7 @@ def main() -> None:
             threading.Timer(0.4, lambda: os._exit(0)).start()
             st.stop()
 
-        st.caption("© 2026 George Gilman · [MIT License](https://github.com/ggilman/vineprojection/blob/main/LICENSE)")
+        st.caption("© 2026 Bayland Blue LLC · [MIT License](https://github.com/ggilman/vineprojection/blob/main/LICENSE)")
 
     # -----------------------------------------------------------------------
     # Determine Active File Input
@@ -2967,7 +2967,7 @@ def main() -> None:
     st.divider()
     st.caption(
         "Vine ETV Analyzer · "
-        "Copyright © 2026 George Gilman · "
+        "Copyright © 2026 Bayland Blue LLC · "
         "[MIT License](https://github.com/ggilman/vineprojection/blob/main/LICENSE)"
     )
 

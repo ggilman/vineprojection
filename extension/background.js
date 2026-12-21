@@ -1,4 +1,4 @@
-// Copyright (c) 2026 George Gilman
+// Copyright (c) 2026 Bayland Blue LLC
 // SPDX-License-Identifier: MIT
 //
 // The toolbar button opens the dashboard in a tab, or focuses it if it is

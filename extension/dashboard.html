@@ -59,9 +59,16 @@
         <p>Press <strong>Refresh from Amazon</strong>. The extension reads your Vine Orders pages
           (amazon.com/vine/orders) using this browser's Amazon sign-in and adds up each order's
           <em>Fair market value</em>. Nothing leaves your browser.</p>
+        <p>Not in Vine yet, or just curious? See how it works with made-up orders first.</p>
+        <button id="try-sample" type="button" class="btn-quiet">Try with sample data</button>
       </section>
 
       <div id="content" hidden>
+        <div id="sample-note" class="sample-note" hidden>
+          <span><strong>Sample data.</strong> These orders are made up and aren't saved.
+            Press <strong>Refresh from Amazon</strong> to read your own.</span>
+          <button id="clear-sample" type="button" class="btn-quiet">Clear sample data</button>
+        </div>
         <section class="kpis" aria-label="Key figures">
           <div class="kpi">
             <div class="kpi-label" id="kpi-window-label">Current window total</div>
@@ -131,7 +138,7 @@
     </main>
   </div>
 
-  <footer class="muted">Vine ETV Analyzer · © 2026 George Gilman · MIT License ·
+  <footer class="muted">Vine ETV Analyzer · © 2026 Bayland Blue LLC · MIT License ·
     Your data stays in this browser.</footer>
 </body>
 </html>

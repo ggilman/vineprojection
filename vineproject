@@ -1,5 +1,5 @@
 #!/usr/bin/env sh
-# Copyright (c) 2026 George Gilman
+# Copyright (c) 2026 Bayland Blue LLC
 # SPDX-License-Identifier: MIT
 #
 # Combined macOS / Linux / Git Bash Launcher & One-Line Web Installer
@@ -65,7 +65,7 @@ DESKTOP_DIR="$HOME/Desktop"
 echo ""
 echo "================================================================"
 echo "  Vine ETV Analyzer - Setup Wizard"
-echo "  Copyright (c) 2026 George Gilman (MIT License)"
+echo "  Copyright (c) 2026 Bayland Blue LLC (MIT License)"
 echo "================================================================"
 echo "  Target Folder    : $INSTALL_DIR"
 if [ -n "$PYTHON_BIN" ]; then

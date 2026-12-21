@@ -1,4 +1,4 @@
-// Copyright (c) 2026 George Gilman
+// Copyright (c) 2026 Bayland Blue LLC
 // SPDX-License-Identifier: MIT
 //
 // Rolling-window math for the Vine ETV extension. Pure functions with no browser

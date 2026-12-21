@@ -1,4 +1,4 @@
-// Copyright (c) 2026 George Gilman
+// Copyright (c) 2026 Bayland Blue LLC
 // SPDX-License-Identifier: MIT
 //
 // Dashboard page: shows the saved orders and claim status at once, and reads
@@ -25,6 +25,7 @@ import {
   fetchCapStatus,
   fetchRecentOrders,
 } from "./vine.js";
+import { makeSampleData } from "./sample.js";
 
 const DEFAULT_SETTINGS = {
   windowDays: 30,
@@ -195,6 +196,7 @@ function render() {
   const hasData = !!data;
   $("empty").hidden = hasData;
   $("content").hidden = !hasData;
+  $("sample-note").hidden = !data?.sample;
   if (!hasData) return;
 
   const s = state.settings;
@@ -241,8 +243,9 @@ function render() {
   const inWindow = orders.filter((o) => o.day > baseDay - windowDays && o.day <= baseDay).length;
   $("kpi-orders-label").textContent = `Orders in the ${windowDays}-day window`;
   $("kpi-orders").textContent = inWindow.toLocaleString("en-US");
-  $("kpi-orders-sub").textContent =
-    `${plural(orders.length, "order")} read ${formatCheckedAt(data.fetchedAt)} (${plural(data.pagesRead, "page")})`;
+  $("kpi-orders-sub").textContent = data.sample
+    ? `${plural(orders.length, "sample order")}`
+    : `${plural(orders.length, "order")} read ${formatCheckedAt(data.fetchedAt)} (${plural(data.pagesRead, "page")})`;
 
   renderBanners({ baseDay, windowDays, horizon, current, variance, blockCents, warnCents, showWarning, blockCross, warnCross, today, data });
   renderChart(rows, { blockCents, warnCents, showWarning, crossing, warnCross, windowDays, horizon });
@@ -353,7 +356,7 @@ function renderChart(rows, opts) {
   const every = Math.max(1, Math.round(rows.length / 7));
   rows.forEach((r, i) => {
     if (i % every !== 0 && i !== rows.length - 1) return;
-    if (i !== rows.length - 1 && rows.length - 1 - i < every / 2) return;
+    if (i !== rows.length - 1 && rows.length - 1 - i < every) return;
     chart.append(svg("text", { x: x(r.offset), y: m.top + plotH + 20, "text-anchor": "middle" }, shortDate(r.day, rows[0].day)));
   });
 
@@ -482,7 +485,7 @@ function renderTables(orders, rows, baseDay, data) {
 
   const sorted = [...orders].sort((a, b) => b.ts - a.ts);
   $("orders-summary").textContent =
-    `Orders read from amazon.com/vine/orders (${plural(sorted.length, "order")}, ${formatCents(sorted.reduce((s, o) => s + o.cents, 0))})`;
+    `${data.sample ? "Sample orders" : "Orders read from amazon.com/vine/orders"} (${plural(sorted.length, "order")}, ${formatCents(sorted.reduce((s, o) => s + o.cents, 0))})`;
   $("orders-body").replaceChildren(
     ...sorted.map((o) => {
       const asinCell = el("td", {});
@@ -518,6 +521,17 @@ async function start() {
     render();
   });
   $("refresh").addEventListener("click", refresh);
+  // Sample data lives in memory only: it is never saved, so a reload or Clear
+  // goes back to the saved orders (or the empty screen).
+  $("try-sample").addEventListener("click", () => {
+    state.ordersData = makeSampleData();
+    render();
+  });
+  $("clear-sample").addEventListener("click", async () => {
+    const saved = await chrome.storage.local.get("ordersData");
+    state.ordersData = saved.ordersData || null;
+    render();
+  });
   let resizeTimer = 0;
   window.addEventListener("resize", () => {
     clearTimeout(resizeTimer);

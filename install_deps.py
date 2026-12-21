@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-# Copyright (c) 2026 George Gilman
+# Copyright (c) 2026 Bayland Blue LLC
 # SPDX-License-Identifier: MIT
 """
 One-Step Startup Auto-Updater, Dependency Checker, Installer & App Launcher

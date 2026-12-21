@@ -112,4 +112,4 @@ If you find behavior that contradicts this notice, that's a bug — please repor
 
 ---
 
-*This notice describes version `automatic`-branch behavior (Live Amazon Vine Connection added). Copyright (c) 2026 George Gilman · [MIT License](LICENSE).*
+*This notice describes version `automatic`-branch behavior (Live Amazon Vine Connection added). Copyright (c) 2026 Bayland Blue LLC · [MIT License](LICENSE).*

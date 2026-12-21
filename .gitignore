@@ -24,3 +24,6 @@ Downloadpage.html
 .DS_Store
 Thumbs.db
 ~$*.xlsx
+# Extension upload builds
+dist/
+store-media/build/

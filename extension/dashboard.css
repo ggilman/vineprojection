@@ -85,6 +85,10 @@ button:focus-visible, input:focus-visible { outline: 2px solid var(--series); ou
 main { display: flex; flex-direction: column; gap: 16px; min-width: 0; }
 .card, .empty { background: var(--surface); border: 1px solid var(--border); border-radius: 10px; padding: 16px 18px; }
 .empty p { max-width: 60ch; }
+.sample-note {
+  display: flex; align-items: center; justify-content: space-between; gap: 12px; flex-wrap: wrap;
+  padding: 10px 14px; border-radius: 8px; border: 1px dashed var(--series); background: var(--info-wash); margin-bottom: 16px;
+}
 
 .kpis { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 12px; }
 @media (max-width: 1100px) { .kpis { grid-template-columns: repeat(2, minmax(0, 1fr)); } }

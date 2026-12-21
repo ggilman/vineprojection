@@ -171,7 +171,7 @@ Once the application opens in your browser (`http://localhost:8501`):
 | `PRIVACY.md` | Full privacy notice (data touched, stored, and transmitted) |
 | `icon.png` / `icon.ico` | Custom application icon for browser tab, Windows `.lnk` shortcut, and macOS/Linux desktop launchers |
 | `requirements.txt` | Python package requirements (`streamlit`, `pandas`, `openpyxl`, `plotly`, `playwright`) |
-| `LICENSE` | MIT License (`Copyright (c) 2026 George Gilman`) |
+| `LICENSE` | MIT License (`Copyright (c) 2026 Bayland Blue LLC`) |
 
 ---
 
@@ -179,4 +179,4 @@ Once the application opens in your browser (`http://localhost:8501`):
 
 This project is licensed under the **MIT License** — see the [LICENSE](LICENSE) file for details.
 
-Copyright (c) 2026 George Gilman
+Copyright (c) 2026 Bayland Blue LLC

@@ -1,0 +1,39 @@
+Know where you stand with your Amazon Vine limit, and the exact day you'll drop back under it.
+
+Vine ETV Analyzer adds up the fair market value (ETV) of your recent Vine orders over a rolling window, shows how close you are to the limit, and projects day by day how your total falls as older orders age out. No spreadsheets, no downloading reports, no guessing.
+
+HOW IT WORKS
+Click the toolbar button to open the dashboard, then press "Refresh from Amazon." The extension reads your Vine Orders pages on amazon.com using the Amazon sign-in already in your browser, collects the fair market value of each order in the window, and checks whether Vine claiming is currently open or paused. It stops reading as soon as it reaches orders older than the window, so it reads only the pages it needs.
+
+WHAT YOU SEE
+• Current rolling total: your fair market value total for the window (30 days by default), and how far over or under the limit you are.
+• Drop-below date: the date your total falls back under the block limit if you place no new orders, and the date it falls under the warning level.
+• Claim status: whether Vine claiming is open or paused, from your last check.
+• Projection chart: your rolling total for each day ahead, with the block limit and warning level marked.
+• Rolling totals: order counts and totals for the last 7 days and the full window.
+• Daily projection table: each upcoming day's total and how it compares to the limit.
+• Order list: every order counted, with its date, product, ASIN and fair market value.
+
+ADJUST IT TO YOUR SITUATION
+• Rolling window length (1–365 days)
+• Block limit and warning level (defaults $6,500 and $6,000; set them to match what Amazon shows you, or set the warning to 0 to hide it)
+• Projection horizon, matched to the window or set separately
+• Base date: today, your latest order date, or any date you choose
+
+PRIVATE BY DESIGN
+• Everything stays in your browser. Your orders, claim status and settings are saved in the extension's local storage, and nothing is sent to us or to any other server.
+• The only site it contacts is www.amazon.com, and only when you press Refresh. Opening the dashboard shows your last saved results without contacting Amazon.
+• No accounts, no tracking, no analytics, no ads.
+• Removing the extension deletes all its saved data.
+
+GOOD TO KNOW
+• Works with Amazon.com (US) Vine accounts. You must be signed in to amazon.com in the same browser.
+• Totals are counted by order date, as shown on your Vine Orders pages. They're an estimate to help you plan. Amazon's own figures are the final word.
+• Projections assume you place no new orders. Any new order raises the total, and the dashboard updates the next time you refresh.
+• Requires Chrome 116 or later, or a recent version of Microsoft Edge.
+
+PERMISSIONS
+• Storage: saves your last results and settings locally so the dashboard opens instantly.
+• Access to www.amazon.com: reads your own Vine Orders page and Vine items page to get fair market values and claim status.
+
+Vine ETV Analyzer is an independent tool. It is not affiliated with, endorsed by, or sponsored by Amazon. Amazon and Amazon Vine are trademarks of Amazon.com, Inc. or its affiliates.

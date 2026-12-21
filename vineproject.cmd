@@ -1,6 +1,6 @@
 <# : batch portion
 @echo off
-REM Copyright (c) 2026 George Gilman
+REM Copyright (c) 2026 Bayland Blue LLC
 REM SPDX-License-Identifier: MIT
 if exist "%~dp0install_deps.py" (
     python -c "import sys; sys.exit(0 if sys.version_info >= (3, 9) else 1)" >nul 2>&1
@@ -18,7 +18,7 @@ set "VINE_SELF=%~f0"
 powershell -NoProfile -ExecutionPolicy Bypass -Command "Invoke-Expression ([System.IO.File]::ReadAllText($env:VINE_SELF))"
 exit /b %ERRORLEVEL%
 #>
-# Copyright (c) 2026 George Gilman
+# Copyright (c) 2026 Bayland Blue LLC
 # SPDX-License-Identifier: MIT
 #
 # One-Line PowerShell Installer & Bootstrapper:
@@ -83,7 +83,7 @@ $ShortcutPath = Join-Path $DesktopDir 'Vine ETV Analyzer.lnk'
 Write-Host ""
 Write-Host "================================================================" -ForegroundColor Cyan
 Write-Host "  Vine ETV Analyzer - Setup Wizard" -ForegroundColor Cyan
-Write-Host "  Copyright (c) 2026 George Gilman (MIT License)" -ForegroundColor DarkCyan
+Write-Host "  Copyright (c) 2026 Bayland Blue LLC (MIT License)" -ForegroundColor DarkCyan
 Write-Host "================================================================" -ForegroundColor Cyan
 Write-Host "  Target Folder    : $InstallDir"
 if ($PyInfo) {

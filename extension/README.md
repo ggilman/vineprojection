@@ -46,6 +46,7 @@ Everything stays in your browser: the extension only talks to `www.amazon.com`
 
 - `calc.js`: rolling-window math (pure; runs in Node too).
 - `vine.js`: fetches and parses the Vine pages.
+- `sample.js`: made-up orders for "Try with sample data" (kept in memory, never saved).
 - `dashboard.*`: the page; `background.js` opens it from the toolbar button.
 - Tests: `node --test extension/tests` from the repo root.
   `extension/tests/fixtures/parity.json` holds the Python app's projection for a set

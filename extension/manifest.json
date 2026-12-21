@@ -2,7 +2,7 @@
   "manifest_version": 3,
   "name": "Vine ETV Analyzer",
   "short_name": "Vine ETV",
-  "version": "0.2.0",
+  "version": "0.2.3",
   "description": "Adds up your Amazon Vine orders' fair market value over a rolling window and projects when you drop back under the cap.",
   "action": {
     "default_title": "Open Vine ETV Analyzer",

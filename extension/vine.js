@@ -1,4 +1,4 @@
-// Copyright (c) 2026 George Gilman
+// Copyright (c) 2026 Bayland Blue LLC
 // SPDX-License-Identifier: MIT
 //
 // Reads Amazon Vine pages with the browser's own Amazon sign-in. Runs in the
